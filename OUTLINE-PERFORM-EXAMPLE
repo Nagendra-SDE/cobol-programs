@@ -1,0 +1,14 @@
+      *
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. OUTLINE-PERFORM-EXAMPLE.
+       
+       
+       PROCEDURE DIVISION.
+       MAIN-PARA.
+        DISPLAY 'This is MAIN-PARA'.
+        PERFORM 0001-DISPLAY1.
+        DISPLAY 'THIS IS END OF MAIN PARA'.
+        STOP RUN.
+        
+       0001-DISPLAY1.
+        DISPLAY 'THIS IS DISPLAY1'.
