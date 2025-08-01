@@ -1,0 +1,25 @@
+      *
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. PERFORM-THRU-EXAMPLE.
+       
+       PROCEDURE DIVISION.
+       MAIN-PARA.
+        DISPLAY 'MAIN PARA STARTED'.
+            PERFORM 0001-FUNCTION1 
+                THRU
+                    0003-FUNCTION3.
+        DISPLAY 'MAIN PARA ENDED'.
+        STOP RUN.
+        
+       0001-FUNCTION1.
+        DISPLAY 'THIS IS FUNCTION1'.
+        
+       0002-FUNCTION2.
+        DISPLAY 'THIS IS FUNCTION2'.
+        
+       0003-FUNCTION3.
+        DISPLAY 'THIS IS FUNCTION3'.
+        
+       0004-FUNCTION4.
+        DISPLAY 'THIS IS FUNCTION4'.
+        
