@@ -1,0 +1,24 @@
+      *
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. CONCATE-STRING-EXAMPLE.
+       
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+        01 WS-GROUP1.
+            03 WS-VARIABLE1 PIC X(30) VALUE 'WELCOME TO MY WORLD'.
+            03 WS-VARIABLE2 PIC X(20) VALUE 'BITCH'.
+            03 WS-VARIABLE3 PIC X(51).
+       
+       PROCEDURE DIVISION.
+        STRING WS-VARIABLE1 DELIMITED BY SIZE,
+                SPACE,
+                WS-VARIABLE2 DELIMITED BY SIZE,
+            INTO WS-VARIABLE3
+                ON OVERFLOW
+                    DISPLAY 'ERROR OCCURED'
+                NOT ON OVERFLOW
+                    DISPLAY 'RESULT : 'WS-VARIABLE3
+        END-STRING.
+        
+        STOP RUN.
+        
