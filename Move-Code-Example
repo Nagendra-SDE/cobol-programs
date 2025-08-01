@@ -1,0 +1,20 @@
+          IDENTIFICATION DIVISION.
+          PROGRAM-ID. MOVE-EXAMPLE.
+          
+          DATA DIVISION.
+          WORKING-STORAGE SECTION.
+          01 WS-GROUP1.
+            03 WS-GROUP1-NAME PIC X(20) VALUE 'NAGENDRA'.
+            03 WS-GROUP1-DOB PIC X(10) VALUE '10-12-1995'.
+            
+          01 WS-GROUP2.
+            03 WS-GROUP2-NAME PIC X(20).
+            03 WS-GROUP2-DOB PIC X(10).
+          
+          PROCEDURE DIVISION.
+            MOVE WS-GROUP1 TO WS-GROUP2.
+            DISPLAY 'WS-GROUP1 : 'WS-GROUP1.
+            DISPLAY ' ----------------------------- '.
+            DISPLAY ' WS-GROUP2 : 'WS-GROUP2.
+            
+            STOP RUN.
